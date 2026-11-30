@@ -9,6 +9,7 @@ import ScentFamilies from './components/ScentFamilies';
 import Contact from './components/Contact';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import TermsOfUse from './components/TermsOfUse';
+import AccountDeletion from './components/AccountDeletion';
 
 const HomePage: React.FC = () => {
   return (
@@ -33,6 +34,7 @@ const App: React.FC = () => {
         <Route path="/" element={<HomePage />} />
         <Route path="/privacidad" element={<PrivacyPolicy />} />
         <Route path="/terminos" element={<TermsOfUse />} />
+        <Route path="/eliminar-cuenta" element={<AccountDeletion />} />
       </Routes>
     </BrowserRouter>
   );

@@ -112,6 +112,7 @@ const PrivacyPolicy: React.FC = () => {
               {' '}{t('privacy.section7.responseTime')}
             </p>
             <p className="mt-4" dangerouslySetInnerHTML={{ __html: t('privacy.section7.inApp') }} />
+            <p className="mt-4" dangerouslySetInnerHTML={{ __html: t('privacy.section7.deletionPage') }} />
           </section>
 
           <section className="mb-10">

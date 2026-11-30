@@ -217,7 +217,7 @@
       "title": "6. Data Sharing",
       "intro": "<strong>We do not sell or share your personal data with third parties</strong> for commercial purposes. Your data is processed only by the following, on our behalf or where required by law:",
       "items": [
-        "<strong>Google (Firebase and Google Cloud):</strong> hosts the app's accounts and data (Firebase Authentication and Cloud Firestore), receives crash reports (Firebase Crashlytics), verifies the app (Firebase App Check, with Apple App Attest), sends account emails and serves perfume images (Google Cloud Storage).",
+        "<strong>Google (Firebase and Google Cloud):</strong> hosts the app's accounts and data (Firebase Authentication and Cloud Firestore), receives crash reports (Firebase Crashlytics), verifies the app (Firebase App Check, with Apple App Attest on iOS and Google Play Integrity on Android), sends account emails and serves perfume images (Google Cloud Storage).",
         "<strong>Apple and Google</strong>, if you sign in with them, under their own privacy policies.",
         "<strong>EmailJS</strong>, which delivers the messages from this website's contact form.",
         "<strong>GitHub Pages</strong>, which hosts this website.",
@@ -236,7 +236,8 @@
       "item6": "<strong>Restriction:</strong> Request the restriction of processing.",
       "outro": "To exercise these rights, write to us at",
       "responseTime": "We will respond within a maximum of 30 days.",
-      "inApp": "From the app itself you can download all your data (<strong>Settings → Account Management → Export My Data</strong>) and delete your account (<strong>Settings → Account Management → Delete Account</strong>)."
+      "inApp": "From the app itself you can download all your data (<strong>Settings → Account Management → Export My Data</strong>) and delete your account (<strong>Settings → Account Management → Delete Account</strong>).",
+      "deletionPage": "You can also see <a href=\"/eliminar-cuenta\" class=\"text-baura-gold hover:underline\">how to delete your account</a>, with or without the app."
     },
     "section8": {
       "title": "8. Security",
@@ -314,6 +315,34 @@
     "section11": {
       "title": "11. Contact",
       "content": "For any inquiries about these terms:"
+    }
+  },
+  "accountDeletion": {
+    "title": "Delete your Baura account",
+    "intro": "You can delete your Baura account (app for iOS and Android) and all its data at any time, from the app or by writing to us.",
+    "inApp": {
+      "title": "From the app",
+      "step1": "Open Baura and sign in.",
+      "step2": "Go to <strong>Settings → Account Management → Delete Account</strong>.",
+      "step3": "Confirm the deletion. If you signed in a while ago, the app will ask you to sign in again first.",
+      "export": "Before that, you can download a copy of your data in <strong>Settings → Account Management → Export My Data</strong>."
+    },
+    "byEmail": {
+      "title": "Without the app",
+      "content": "Write to <a href=\"mailto:business@baura.app\" class=\"text-baura-gold hover:underline\">business@baura.app</a> from your account's email with the subject \"Delete my account\". We will delete the account and all its data within 30 days and confirm it by email."
+    },
+    "deleted": {
+      "title": "What is deleted",
+      "item1": "Your account: name, email and user ID.",
+      "item2": "Your collection: tried perfumes with your opinions, and your wishlist.",
+      "item3": "Your scent profiles and your test answers.",
+      "item4": "Your similarity votes and ratings. Community ratings are recalculated without them."
+    },
+    "kept": {
+      "title": "What is kept",
+      "item1": "Crash reports, for up to 90 days. They don't include your name or email and aren't linked to your account.",
+      "item2": "If you wrote to us, your contact details, for up to 12 months after the last message.",
+      "more": "More details in the <a href=\"/privacidad\" class=\"text-baura-gold hover:underline\">Privacy Policy</a>."
     }
   }
 }
