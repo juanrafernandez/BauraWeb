@@ -9,6 +9,7 @@ import react from '@vitejs/plugin-react';
 const staticRoutes: Record<string, string> = {
   privacidad: 'Política de Privacidad | Baura',
   terminos: 'Términos de Uso | Baura',
+  'eliminar-cuenta': 'Eliminar tu cuenta | Baura',
 };
 
 function staticRoutePages(): Plugin {

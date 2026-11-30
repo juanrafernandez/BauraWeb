@@ -217,7 +217,7 @@
       "title": "6. Partage des données",
       "intro": "<strong>Nous ne vendons ni ne partageons vos données personnelles avec des tiers</strong> à des fins commerciales. Elles ne sont traitées que par les acteurs suivants, pour notre compte ou en vertu d'une obligation légale :",
       "items": [
-        "<strong>Google (Firebase et Google Cloud) :</strong> héberge les comptes et les données de l'application (Firebase Authentication et Cloud Firestore), reçoit les rapports de plantage (Firebase Crashlytics), vérifie l'application (Firebase App Check, avec Apple App Attest), envoie les e-mails du compte et sert les images des parfums (Google Cloud Storage).",
+        "<strong>Google (Firebase et Google Cloud) :</strong> héberge les comptes et les données de l'application (Firebase Authentication et Cloud Firestore), reçoit les rapports de plantage (Firebase Crashlytics), vérifie l'application (Firebase App Check, avec Apple App Attest sur iOS et Google Play Integrity sur Android), envoie les e-mails du compte et sert les images des parfums (Google Cloud Storage).",
         "<strong>Apple et Google</strong>, si vous vous connectez avec eux, selon leurs propres politiques de confidentialité.",
         "<strong>EmailJS</strong>, qui nous transmet les messages du formulaire de contact de ce site.",
         "<strong>GitHub Pages</strong>, qui héberge ce site.",
@@ -236,7 +236,8 @@
       "item6": "<strong>Limitation :</strong> Demander la limitation du traitement.",
       "outro": "Pour exercer ces droits, écrivez-nous à",
       "responseTime": "Nous répondrons dans un délai maximum de 30 jours.",
-      "inApp": "Depuis l'application, vous pouvez télécharger toutes vos données (<strong>Settings → Account Management → Export My Data</strong>) et supprimer votre compte (<strong>Settings → Account Management → Delete Account</strong>)."
+      "inApp": "Depuis l'application, vous pouvez télécharger toutes vos données (<strong>Settings → Account Management → Export My Data</strong>) et supprimer votre compte (<strong>Settings → Account Management → Delete Account</strong>).",
+      "deletionPage": "Vous pouvez aussi consulter <a href=\"/eliminar-cuenta\" class=\"text-baura-gold hover:underline\">comment supprimer votre compte</a>, avec ou sans l'application."
     },
     "section8": {
       "title": "8. Sécurité",
@@ -314,6 +315,34 @@
     "section11": {
       "title": "11. Contact",
       "content": "Pour toute question concernant ces conditions :"
+    }
+  },
+  "accountDeletion": {
+    "title": "Supprimer votre compte Baura",
+    "intro": "Vous pouvez supprimer votre compte Baura (application pour iOS et Android) et toutes ses données à tout moment, depuis l'application ou en nous écrivant.",
+    "inApp": {
+      "title": "Depuis l'application",
+      "step1": "Ouvrez Baura et connectez-vous.",
+      "step2": "Allez dans <strong>Settings → Account Management → Delete Account</strong>.",
+      "step3": "Confirmez la suppression. Si votre connexion date un peu, l'application vous demandera de vous reconnecter d'abord.",
+      "export": "Avant, vous pouvez télécharger une copie de vos données dans <strong>Settings → Account Management → Export My Data</strong>."
+    },
+    "byEmail": {
+      "title": "Sans l'application",
+      "content": "Écrivez à <a href=\"mailto:business@baura.app\" class=\"text-baura-gold hover:underline\">business@baura.app</a> depuis l'e-mail de votre compte avec l'objet « Supprimer mon compte ». Nous supprimerons le compte et toutes ses données sous 30 jours maximum et vous le confirmerons par e-mail."
+    },
+    "deleted": {
+      "title": "Ce qui est supprimé",
+      "item1": "Votre compte : nom, e-mail et identifiant utilisateur.",
+      "item2": "Votre collection : parfums essayés avec vos avis, et votre liste d'envies.",
+      "item3": "Vos profils olfactifs et vos réponses au test.",
+      "item4": "Vos votes de similarité et vos notes. Les notes de la communauté sont recalculées sans eux."
+    },
+    "kept": {
+      "title": "Ce qui est conservé",
+      "item1": "Les rapports de plantage, 90 jours maximum. Ils n'incluent ni votre nom ni votre e-mail et ne sont pas associés à votre compte.",
+      "item2": "Si vous nous avez écrit, vos coordonnées, jusqu'à 12 mois après le dernier échange.",
+      "more": "Plus de détails dans la <a href=\"/privacidad\" class=\"text-baura-gold hover:underline\">Politique de confidentialité</a>."
     }
   }
 }

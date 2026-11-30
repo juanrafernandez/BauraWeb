@@ -217,7 +217,7 @@
       "title": "6. Compartición de datos",
       "intro": "<strong>No vendemos ni compartimos tus datos personales con terceros</strong> con fines comerciales. Solo los tratan, por cuenta nuestra o por obligación legal:",
       "items": [
-        "<strong>Google (Firebase y Google Cloud):</strong> aloja las cuentas y los datos de la app (Firebase Authentication y Cloud Firestore), recibe los informes de fallos (Firebase Crashlytics), verifica la app (Firebase App Check, con Apple App Attest), envía los correos de la cuenta y sirve las imágenes de los perfumes (Google Cloud Storage).",
+        "<strong>Google (Firebase y Google Cloud):</strong> aloja las cuentas y los datos de la app (Firebase Authentication y Cloud Firestore), recibe los informes de fallos (Firebase Crashlytics), verifica la app (Firebase App Check, con Apple App Attest en iOS y Google Play Integrity en Android), envía los correos de la cuenta y sirve las imágenes de los perfumes (Google Cloud Storage).",
         "<strong>Apple y Google</strong>, si inicias sesión con ellos, conforme a sus propias políticas de privacidad.",
         "<strong>EmailJS</strong>, que nos hace llegar los mensajes del formulario de contacto de esta web.",
         "<strong>GitHub Pages</strong>, que publica esta web.",
@@ -236,7 +236,8 @@
       "item6": "<strong>Limitación:</strong> Solicitar la limitación del tratamiento.",
       "outro": "Para ejercer estos derechos, escríbenos a",
       "responseTime": "Responderemos en un plazo máximo de 30 días.",
-      "inApp": "Desde la propia app puedes descargar todos tus datos (<strong>Ajustes → Gestión de Cuenta → Exportar Mis Datos</strong>) y eliminar tu cuenta (<strong>Ajustes → Gestión de Cuenta → Eliminar Cuenta</strong>)."
+      "inApp": "Desde la propia app puedes descargar todos tus datos (<strong>Ajustes → Gestión de Cuenta → Exportar Mis Datos</strong>) y eliminar tu cuenta (<strong>Ajustes → Gestión de Cuenta → Eliminar Cuenta</strong>).",
+      "deletionPage": "También puedes ver <a href=\"/eliminar-cuenta\" class=\"text-baura-gold hover:underline\">cómo eliminar tu cuenta</a>, con o sin la app."
     },
     "section8": {
       "title": "8. Seguridad",
@@ -314,6 +315,34 @@
     "section11": {
       "title": "11. Contacto",
       "content": "Para cualquier consulta sobre estos términos:"
+    }
+  },
+  "accountDeletion": {
+    "title": "Eliminar tu cuenta de Baura",
+    "intro": "Puedes eliminar tu cuenta de Baura (app para iOS y Android) y todos sus datos cuando quieras, desde la app o escribiéndonos.",
+    "inApp": {
+      "title": "Desde la app",
+      "step1": "Abre Baura e inicia sesión.",
+      "step2": "Ve a <strong>Ajustes → Gestión de Cuenta → Eliminar Cuenta</strong>.",
+      "step3": "Confirma la eliminación. Si hace tiempo que iniciaste sesión, la app te pedirá entrar de nuevo antes de borrarla.",
+      "export": "Antes, si quieres, puedes descargar una copia de tus datos en <strong>Ajustes → Gestión de Cuenta → Exportar Mis Datos</strong>."
+    },
+    "byEmail": {
+      "title": "Sin la app",
+      "content": "Escríbenos a <a href=\"mailto:business@baura.app\" class=\"text-baura-gold hover:underline\">business@baura.app</a> desde el email de tu cuenta con el asunto «Eliminar mi cuenta». Eliminaremos la cuenta y todos sus datos en un plazo máximo de 30 días y te lo confirmaremos por email."
+    },
+    "deleted": {
+      "title": "Qué se elimina",
+      "item1": "Tu cuenta: nombre, email e identificador de usuario.",
+      "item2": "Tu colección: perfumes probados con tus opiniones y tu lista de deseos.",
+      "item3": "Tus perfiles olfativos y las respuestas del test.",
+      "item4": "Tus votos de similitud y tus valoraciones. Las notas de la comunidad se recalculan sin ellos."
+    },
+    "kept": {
+      "title": "Qué se conserva",
+      "item1": "Los informes de fallos, hasta 90 días. No incluyen tu nombre ni tu email y no se asocian a tu cuenta.",
+      "item2": "Si nos escribiste, los datos de contacto, hasta 12 meses después de la última comunicación.",
+      "more": "Más detalles en la <a href=\"/privacidad\" class=\"text-baura-gold hover:underline\">Política de Privacidad</a>."
     }
   }
 }
